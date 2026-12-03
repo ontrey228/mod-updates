@@ -6,11 +6,11 @@
       "channels": {
         "stable": {
           "enabled": true,
-          "minimumSupportedBuild": 63,
+          "minimumSupportedBuild": 80,
           "latest": {
-            "build": 84,
-            "version": "13.2",
-            "url": "https://t.me/iosmoda/12",
+            "build": 85,
+            "version": "13.5",
+            "url": "https://t.me/iosmoda/13",
             "notes": ""
           }
         }
