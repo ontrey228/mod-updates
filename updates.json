@@ -65,12 +65,12 @@
       "name": "Spotify Pro",
       "channels": {
         "stable": {
-          "enabled": false,
+          "enabled": true,
           "minimumSupportedBuild": 0,
           "latest": {
-            "build": 919002270,
-            "version": "1.3.6",
-            "url": "https://t.me/iosmod",
+            "build": 920602786,
+            "version": "1.3.9",
+            "url": "https://t.me/iosmoda/16",
             "notes": ""
           }
         }
