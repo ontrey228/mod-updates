@@ -50,12 +50,12 @@
       "name": "SoundCloud @iosmod",
       "channels": {
         "stable": {
-          "enabled": false,
+          "enabled": true,
           "minimumSupportedBuild": 0,
           "latest": {
-            "build": 1262169,
-            "version": "8.83.0",
-            "url": "https://t.me/iosmod",
+            "build": 1263001,
+            "version": "9.2.0",
+            "url": "https://t.me/iosmoda/15",
             "notes": ""
           }
         }
